@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "925104084727",
+    "firebase_url": "https://baigiuaky-81510-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "baigiuaky-81510",
+    "storage_bucket": "baigiuaky-81510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925104084727:android:40e43615e6f94c1d64e5f2",
+        "android_client_info": {
+          "package_name": "bai.giuaky"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ldqADDSxrTxDHGBISGJPmHzWkUlPawk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925104084727:android:648de562fee28a1a64e5f2",
+        "android_client_info": {
+          "package_name": "com.example.baigiuaky"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ldqADDSxrTxDHGBISGJPmHzWkUlPawk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
